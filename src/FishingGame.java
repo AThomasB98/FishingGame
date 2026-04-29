@@ -192,3 +192,4 @@ public class FishingGame extends JPanel implements ActionListener, KeyListener {
         }
     }
 }
+}
